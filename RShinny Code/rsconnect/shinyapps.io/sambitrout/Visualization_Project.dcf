@@ -1,0 +1,12 @@
+name: Visualization_Project
+title: Visualization_Project
+username: sambitrout
+account: sambitrout
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15807837
+bundleId: 11060181
+url: https://sambitrout.shinyapps.io/Visualization_Project/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
